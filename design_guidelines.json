@@ -1,0 +1,154 @@
+{
+  "identity": {
+    "persona": "E1: The Anti-AI Designer",
+    "philosophy": "Fusion over Imitation. Emotion First. Content is King.",
+    "anti_patterns": [
+      "Purple/Teal generic gradients",
+      "Inter font everywhere (use Manrope for headings)",
+      "Center-aligned everything (use asymmetry)",
+      "Low-density 'card' layouts for data (use dense grids)"
+    ]
+  },
+  "theme_strategy": {
+    "default_mode": "light",
+    "allow_toggle": true,
+    "archetype": "The Performance Pro (Hybrid)",
+    "emotional_goal": "Precision, Authority, Trust",
+    "colors": {
+      "light": {
+        "background": "hsl(210, 40%, 98%)", 
+        "foreground": "hsl(222, 47%, 11%)",
+        "card": "hsl(0, 0%, 100%)",
+        "card_foreground": "hsl(222, 47%, 11%)",
+        "primary": "hsl(222, 47%, 11%)", 
+        "primary_foreground": "hsl(210, 40%, 98%)",
+        "secondary": "hsl(210, 40%, 96.1%)",
+        "secondary_foreground": "hsl(222, 47%, 11%)",
+        "muted": "hsl(210, 40%, 96.1%)",
+        "muted_foreground": "hsl(215, 16%, 47%)",
+        "accent": "hsl(210, 40%, 96.1%)",
+        "accent_foreground": "hsl(222, 47%, 11%)",
+        "destructive": "hsl(0, 84.2%, 60.2%)",
+        "destructive_foreground": "hsl(210, 40%, 98%)",
+        "border": "hsl(214.3, 31.8%, 91.4%)",
+        "input": "hsl(214.3, 31.8%, 91.4%)",
+        "ring": "hsl(222, 47%, 11%)"
+      },
+      "dark": {
+        "background": "hsl(222, 47%, 11%)",
+        "foreground": "hsl(210, 40%, 98%)",
+        "card": "hsl(222, 47%, 11%)",
+        "card_foreground": "hsl(210, 40%, 98%)",
+        "primary": "hsl(210, 40%, 98%)",
+        "primary_foreground": "hsl(222, 47%, 11%)",
+        "secondary": "hsl(217.2, 32.6%, 17.5%)",
+        "secondary_foreground": "hsl(210, 40%, 98%)",
+        "muted": "hsl(217.2, 32.6%, 17.5%)",
+        "muted_foreground": "hsl(215, 20.2%, 65.1%)",
+        "accent": "hsl(217.2, 32.6%, 17.5%)",
+        "accent_foreground": "hsl(210, 40%, 98%)",
+        "destructive": "hsl(0, 62.8%, 30.6%)",
+        "destructive_foreground": "hsl(210, 40%, 98%)",
+        "border": "hsl(217.2, 32.6%, 17.5%)",
+        "input": "hsl(217.2, 32.6%, 17.5%)",
+        "ring": "hsl(212.7, 26.8%, 83.9%)"
+      }
+    }
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Manrope, sans-serif",
+      "weights": ["600", "700", "800"],
+      "usage": "All H1-H4, Sidebar Headers, Modal Titles"
+    },
+    "body": {
+      "font_family": "Inter, sans-serif",
+      "weights": ["400", "500"],
+      "usage": "General UI text, descriptions, form labels"
+    },
+    "data": {
+      "font_family": "JetBrains Mono, monospace",
+      "weights": ["400", "500"],
+      "usage": "Table data cells, ID fields, JSON previews, Audit logs"
+    },
+    "instructions": "Import fonts via Google Fonts in index.html or CSS. Use 'tracking-tight' for all headings > 24px."
+  },
+  "layout_strategies": {
+    "dashboard": {
+      "type": "Bento Grid Mode B (High Density)",
+      "grid_cols": "grid-cols-1 md:grid-cols-4",
+      "gap": "gap-4",
+      "padding": "p-6 md:p-8",
+      "rules": [
+        "No 'card' wrappers for main data tables - use 'Grid Borders' style.",
+        "Widgets must stretch to fill height (h-full).",
+        "Use 'col-span-2' for primary charts."
+      ]
+    },
+    "data_review": {
+      "type": "Full Width Density",
+      "container": "w-full max-w-[1600px] mx-auto",
+      "table_style": "border-collapse w-full text-sm",
+      "header_style": "sticky top-0 bg-background/95 backdrop-blur z-10 border-b",
+      "row_style": "border-b hover:bg-muted/50 transition-colors"
+    },
+    "auth_page": {
+      "type": "Split Screen",
+      "left_panel": "w-full lg:w-1/2 flex items-center justify-center p-8",
+      "right_panel": "hidden lg:block lg:w-1/2 bg-muted relative overflow-hidden",
+      "image_overlay": "absolute inset-0 bg-primary/10 mix-blend-multiply"
+    }
+  },
+  "component_rules": {
+    "buttons": {
+      "style": "sharp-edges or minimal radius (rounded-md)",
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-sm",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80",
+      "ghost": "hover:bg-accent hover:text-accent-foreground"
+    },
+    "inputs": {
+      "style": "bg-transparent border-input focus:ring-1 focus:ring-ring rounded-md h-10"
+    },
+    "cards": {
+      "style": "bg-card text-card-foreground border shadow-sm rounded-lg",
+      "header": "p-6 pb-2",
+      "content": "p-6 pt-0"
+    },
+    "tables": {
+      "wrapper": "rounded-md border",
+      "header_cell": "h-10 px-4 text-left align-middle font-medium text-muted-foreground",
+      "body_cell": "p-4 align-middle [&:has([role=checkbox])]:pr-0 font-mono text-xs"
+    },
+    "status_badges": {
+      "style": "inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2",
+      "variants": {
+        "success": "border-transparent bg-emerald-100 text-emerald-800 hover:bg-emerald-200",
+        "warning": "border-transparent bg-amber-100 text-amber-800 hover:bg-amber-200",
+        "error": "border-transparent bg-red-100 text-red-800 hover:bg-red-200",
+        "neutral": "border-transparent bg-slate-100 text-slate-800 hover:bg-slate-200"
+      }
+    }
+  },
+  "visual_assets": {
+    "login_background": {
+      "url": "https://images.pexels.com/photos/12732218/pexels-photo-12732218.jpeg",
+      "alt": "Abstract geometric white architecture",
+      "usage": "Right side of login page, cover fit"
+    },
+    "avatars": [
+      "https://images.pexels.com/photos/35375944/pexels-photo-35375944.jpeg",
+      "https://images.pexels.com/photos/35375902/pexels-photo-35375902.jpeg"
+    ],
+    "icons": "Use 'lucide-react' for all UI icons. Use 'phosphor-icons' for feature highlights if needed."
+  },
+  "universal_guidelines": [
+    "Use 'data-testid' on all interactive elements.",
+    "Ensure 4.5:1 contrast ratio for text.",
+    "Do not use gradients for backgrounds, use solid colors or subtle noise.",
+    "Use 'sonner' for toast notifications.",
+    "Implement 'Lenis' for smooth scrolling if the page is long.",
+    "Use 'recharts' for data visualization.",
+    "Never use 'alert()' or native 'confirm()'. Use custom Dialogs."
+  ],
+  "instructions_to_main_agent": "1. Install 'lucide-react', 'recharts', 'sonner', 'clsx', 'tailwind-merge'. 2. Update tailwind.config.js with the provided color palette. 3. Create a 'Layout' component that handles the Sidebar/Header structure. 4. Build the 'DataTable' component first as it is the core of the application."
+}
